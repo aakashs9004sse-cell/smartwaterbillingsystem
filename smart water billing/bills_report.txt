@@ -1,0 +1,4 @@
+101 Residential 25 kL Bill=575.00 Late=28.75 Total=603.75
+102 Commercial 60 kL Bill=2250.00 Late=0.00 Total=2250.00
+103 Industrial 120 kL Bill=6300.00 Late=315.00 Total=6615.00
+104 Residential 15 kL Bill=300.00 Late=0.00 Total=300.00

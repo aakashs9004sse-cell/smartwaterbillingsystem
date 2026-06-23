@@ -1,0 +1,3 @@
+Residential Revenue = 903.75
+Commercial Revenue = 2250.00
+Industrial Revenue = 6615.00

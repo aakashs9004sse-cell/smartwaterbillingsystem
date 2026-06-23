@@ -1,0 +1,19 @@
+{
+  "Residential": [
+    {"upto":20,"rate":20},
+    {"upto":50,"rate":35},
+    {"upto":"max","rate":50}
+  ],
+
+  "Commercial": [
+    {"upto":30,"rate":30},
+    {"upto":80,"rate":45},
+    {"upto":"max","rate":60}
+  ],
+
+  "Industrial": [
+    {"upto":50,"rate":40},
+    {"upto":100,"rate":55},
+    {"upto":"max","rate":70}
+  ]
+}
